@@ -1,6 +1,10 @@
 // SPDX-License-Identifier: MIT
 pragma solidity ^0.8.0;
 
+//buildbuild challenge https://speedrunethereum.com/challenge/stablecoins
+//https://github.com/OwlWilderness/challenge-stablecoins
+//quantumtekh.eth
+
 import "@openzeppelin/contracts/access/Ownable.sol";
 import "@openzeppelin/contracts/utils/ReentrancyGuard.sol";
 import "./MyUSD.sol";
